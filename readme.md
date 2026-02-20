@@ -51,7 +51,8 @@ CREATE DATABASE db_cadastro_aluno;
 
 ---
 <p style="color: red;">Desenvolvedor</p>
-[Valentina Senger Spinelli]([https://br.linkedin.com/in/vedilson](https://www.linkedin.com/in/valentina-senger-spinelli-53802b325/))
+[Valentina Senger Spinelli] ([https://br.linkedin.com/in/vedilson](https://www.linkedin.com/in/valentina-senger-spinelli-53802b325/))
+
 
 
 
