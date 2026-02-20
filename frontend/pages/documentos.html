@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Aluno - Cadastro de Documentos</title>
+    <link rel="stylesheet" href="../css/cadastro.css">
+</head>
+<body>
+     <header>
+        <section id="logoMenu">
+            <a href="/frontend/index.html" target="_self">
+                <h1>Smart Fila</h1>
+            </a>
+        </section>
+        <section id="menuCadastro">
+            <a href="../pages/turma.html" target="_self">
+                <button type="button">Cad. Turma</button>
+            </a>
+            <a href="../pages/documentos.html" target="_self">
+                <button type="button">Cad. Documentos</button>
+            </a>
+            <a href="../pages/aluno.html" target="_self">
+                <button type="button">Cad. Aluno</button>
+            </a>
+        </section>
+    </header>
+    <main class="container-cadastro">
+        <section id="formulario">
+            <h2>Cadastrar Documentos</h2>
+            <form id="documentosForm">
+                <input type="hidden" id="documentoId">
+                <div class="inputGroup">
+                    <label for="rg">RG:</label>
+                    <input type="text" id="rg" placeholder="Ex.: 12.415.789-1">
+                </div>
+                <div class="inputGroup">
+                    <label for="cpf">CPF:</label>
+                    <input type="text" id="rg" placeholder="Ex.: 127.415.789-17">
+                </div>
+                <button type="submit" id="btnSalvar">Salvar Documentos</button>
+            </form>
+        </section>
+        <section id="lista">
+            <h2>Documentos Cadastradas</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>RG</th>
+                        <TH>CPF</TH>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="corpoTabela">
+
+                </tbody>
+            </table>
+        </section>
+</body>
+</html>
