@@ -50,7 +50,8 @@ CREATE DATABASE db_cadastro_aluno;
 [x] Excluir Aluno
 
 ---
-<p style="color: red;">Desenvolvedor(es)</p>
-[Vedilson Prado](https://br.linkedin.com/in/vedilson)
+<p style="color: red;">Desenvolvedor</p>
+[Valentina Senger Spinelli]([https://br.linkedin.com/in/vedilson](https://www.linkedin.com/in/valentina-senger-spinelli-53802b325/))
+
 
 
